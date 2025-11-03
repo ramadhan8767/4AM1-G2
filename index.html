@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عروض باوربوينت - متوسطة بل فضل مختار</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/jpg" sizes="32*32" href="صور/ico.jpg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- مؤشر الماوس المخصص -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- تأثيرات الخلفية المتحركة -->
+    <div class="bg-animation">
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-file-powerpoint"></i>
+                <span>عروض باوربوينت</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">الرئيسية</a>
+                <a href="pp/myمشروع de معاذ.pptx" class="nav-link">العرض</a>
+                <a href="pp/myمشروع de معاذ.pptx" class="nav-link">تحميل</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- قسم البداية -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">عرض باوربوينت <span class="typing-text"></span></h1>
+            <p class="hero-description">استمتع بعرض باوربوينت رائع مع إمكانية المشاهدة المباشرة والتحميل</p>
+            <div class="hero-buttons">
+                <a href="#presentation" class="btn btn-primary">
+                    <i class="fas fa-play"></i>
+                    مشاهدة العرض
+                </a>
+                <a href="pp/myمشروع de معاذ.pptx" class="btn btn-secondary" download>
+                    <i class="fas fa-download"></i>
+                    تحميل الملف
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">تحميل</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="95">0</span>
+                    <span class="stat-label">تقييم</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="24">0</span>
+                    <span class="stat-label">ساعة عمل</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card">
+                <i class="fas fa-file-powerpoint"></i>
+            </div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم العرض -->
+    <section id="presentation" class="presentation-section">
+        <div class="container">
+            <h2 class="section-title">مشاهدة العرض التقديمي</h2>
+            <div class="presentation-container">
+                <div class="presentation-viewer">
+                    <div class="viewer-header">
+                        <span>عرض باوربوينت</span>
+                        <div class="viewer-controls">
+                            <button class="control-btn"><i class="fas fa-expand"></i></button>
+                            <button class="control-btn"><i class="fas fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="presentation-placeholder">
+                        <i class="fas fa-file-powerpoint"></i>
+                        <p>هنا سيتم عرض ملف الباوربوينت</p>
+                        <small>لتحميل الملف، انتقل إلى قسم التحميل أدناه</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التحميل -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <h2 class="section-title">تحميل ملف الباوربوينت</h2>
+            <div class="download-card">
+                <div class="file-info">
+                    <div class="file-icon">
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                    <div class="file-details">
+                        <h3>عرض باوربوينت</h3>
+                        <p>حجم الملف: 2.5 ميجابايت</p>
+                        <p>صيغة الملف: .pptx</p>
+                        <div class="file-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="download-action">
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i>
+                        تحميل الملف
+                    </button>
+                    <div class="download-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <span class="progress-text">جاهز للتحميل</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معلومات المطور والراعي -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>المبرمج</h3>
+                    <p>أحمد معاذ</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>الراعي</h3>
+                    <p>شيخ شهري طيب</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>المؤسسة</h3>
+                    <p>متوسطة بل فضل مختار</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-file-powerpoint"></i>
+                    <span>عروض باوربوينت</span>
+                </div>
+                <div class="footer-info">
+                    <p>جميع الحقوق محفوظة &copy;2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
